@@ -1,0 +1,11 @@
+[Unit]
+Description=Tunnel Guardian check
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/linkguard.sh
+
+
+
+
+
